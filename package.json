@@ -1,6 +1,6 @@
 {
   "name": "temporal-business-days",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Business-day math (skip weekends and holidays) built natively on the Temporal API — no legacy Date wrapping.",
   "keywords": [
     "temporal",
