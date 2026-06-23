@@ -1,5 +1,10 @@
 # temporal-business-days
 
+[![npm version](https://img.shields.io/npm/v/temporal-business-days.svg)](https://www.npmjs.com/package/temporal-business-days)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/temporal-business-days)](https://bundlephobia.com/package/temporal-business-days)
+[![license](https://img.shields.io/npm/l/temporal-business-days.svg)](./LICENSE)
+[![downloads](https://img.shields.io/npm/dm/temporal-business-days.svg)](https://www.npmjs.com/package/temporal-business-days)
+
 Business-day math — skipping weekends and holidays — built natively on the
 [Temporal](https://tc39.es/proposal-temporal/docs/) API. Works with
 `Temporal.PlainDate` directly instead of wrapping the legacy `Date` object.
